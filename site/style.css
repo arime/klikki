@@ -1,0 +1,227 @@
+:root {
+  --ink: #0b0b0c;
+  --surface: #17171a;
+  --line: #2a2a2e;
+  --dial-white: #f3eee6;
+  --muted: #8a8780;
+  --soft: #bcb7af;
+  --amber: #ffb224;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--dial-white);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Every page: the same column, top bar, title block and footer. */
+
+main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 20px 20px 64px;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--dial-white);
+  font-weight: 700;
+}
+
+.brand:hover,
+.brand:focus-visible {
+  text-decoration: none;
+}
+
+.brand img {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  box-shadow: 0 0 0 1px var(--line);
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  font-size: 15px;
+}
+
+.hero {
+  text-align: center;
+  margin: 48px 0 40px;
+}
+
+/* Running text on the support and privacy pages. */
+.prose {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0;
+  font-size: 40px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+h2 {
+  margin: 40px 0 8px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+h3 {
+  margin: 24px 0 4px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+p,
+ul {
+  margin: 0 0 12px;
+}
+
+/* Text under a section heading or a question, a step dimmer than the heading. The cards and
+   the lead paragraph before the first heading keep the full colour. */
+.prose > h2 ~ p,
+.prose > h2 ~ ul,
+.prose > h3 ~ p,
+.prose > h3 ~ ul {
+  color: var(--soft);
+}
+
+ul {
+  padding-left: 22px;
+}
+
+a {
+  color: var(--amber);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  text-decoration: underline;
+}
+
+nav a[aria-current="page"] {
+  color: var(--dial-white);
+  font-weight: 600;
+}
+
+.card {
+  background: var(--surface);
+  border-radius: 16px;
+  padding: 20px;
+  margin: 24px 0;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+/* Home page */
+
+.hero .app-icon {
+  width: 112px;
+  height: 112px;
+  border-radius: 26px;
+  box-shadow: 0 0 0 1px var(--line);
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.tagline {
+  margin: 8px 0 20px;
+  font-size: 20px;
+  color: var(--muted);
+}
+
+.pill {
+  display: inline-block;
+  margin: 0;
+  padding: 10px 20px;
+  border: 1.5px solid var(--amber);
+  border-radius: 999px;
+  color: var(--amber);
+  font-weight: 600;
+}
+
+.shots {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 0 0 48px;
+}
+
+.shots img {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  min-width: 0;
+  border-radius: 12% / 5.5%;
+  box-shadow: 0 0 0 1px var(--line);
+}
+
+.shots.small img {
+  max-width: 200px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 8px 32px;
+  margin: 0 0 48px;
+}
+
+.features h2 {
+  margin: 16px 0 4px;
+  color: var(--amber);
+  font-size: 18px;
+}
+
+.features p {
+  color: var(--dial-white);
+}
+
+.closing {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+footer {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}

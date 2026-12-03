@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
+build/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Local release tooling
+/scripts/appstore.sh
+/scripts/appstore.swift
+/scripts/testflight.sh
+/scripts/UploadOptions.plist
+
+# Local work
+/.claude/
+/.superpowers/
